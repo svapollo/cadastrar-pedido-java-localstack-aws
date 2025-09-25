@@ -39,4 +39,5 @@ build/
 .DS_Store
 
 ### Projeto ###
-.env
+#.env // Não fazer isso em projeto real, tô deixando ir para o github
+## //apenas para facilitar o teste de quem clonar o repositório
